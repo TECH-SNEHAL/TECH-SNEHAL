@@ -22,7 +22,7 @@ A live WebAR platform: print a photo, scan it with a phone, and the photo plays 
 - Load-tested for a 10,000-student event: 25 scans/s, 0 errors
 - Paid plans with expiry and reminder emails, data stored by region
 
-`React` `Cloudflare Workers` `R2` `Supabase` `8th Wall` `three.js`
+`React` `Cloudflare Workers` `R2` `Supabase` `WebAR` `three.js`
 
 </td>
 </tr>
