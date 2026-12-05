@@ -57,7 +57,7 @@ Company website for an IT services company, with lead capture, SEO and motion.
 </tr>
 </table>
 
-**Also built:** EvidenceSecure, a Flutter app for police and court evidence, with files on IPFS and SHA-256 hashes checked on the Ethereum blockchain.
+**Also built:** [EvidenceSecure](https://github.com/TECH-SNEHAL/evidence-secure-app-block-chain), a Flutter app for police and court evidence, with files on IPFS and SHA-256 hashes checked on the Ethereum blockchain.
 
 ---
 
