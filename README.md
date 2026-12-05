@@ -69,7 +69,7 @@ Company website for an IT services company, with lead capture, SEO and motion.
 | **Frontend** | React, Next.js, Vite, Tailwind CSS, Framer Motion |
 | **Mobile** | Flutter, installable web apps (PWA) |
 | **Backend and cloud** | Cloudflare Workers, Durable Objects, R2, Supabase (PostgreSQL, Auth, Row Level Security), REST APIs, WebSockets |
-| **AR, 3D and real-time** | WebAR, 8th Wall image and cylinder tracking, three.js, WebRTC |
+| **AR, 3D and real-time** | WebAR, image and cylinder tracking, three.js, WebRTC |
 | **Payments and email** | Cashfree, Resend |
 | **Testing and tools** | k6 load testing, Puppeteer, Git, GitHub, Wrangler |
 
